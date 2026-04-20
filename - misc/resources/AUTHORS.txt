@@ -1,0 +1,80 @@
+### 1. Science & Technology Authors
+* **Henry Gray (1827–1861):** An English anatomist and surgeon. He is most famous for publishing the book *Gray's Anatomy*, which remains a standard reference for medical students over 160 years later. He died tragically young from smallpox at age 34.
+* **Richard Dawkins (b. 1941):** A British evolutionary biologist and ethologist. He rose to fame for his gene-centered view of evolution and later became a leading figure in the "New Atheism" movement, known for his rigorous scientific advocacy.
+* **Siddhartha Mukherjee (b. 1970):** An Indian-American physician, biologist, and oncologist. He is a professor at Columbia University and won the Pulitzer Prize for his work in making the complex history of cancer accessible to the public.
+* **Robert C. Martin (b. 1952):** Commonly known as "Uncle Bob," he is a massive figure in the software engineering world. He was one of the authors of the Agile Manifesto and has spent decades teaching clean coding practices and software craftsmanship.
+* **Stephen Hawking (1942–2018):** An English theoretical physicist and cosmologist. Despite battling ALS for most of his life, he transformed our understanding of black holes and the Big Bang, becoming a global icon of scientific curiosity.
+* **Rebecca Skloot (b. 1972):** An American science writer who specializes in narrative non-fiction. She spent over a decade researching the story of Henrietta Lacks, bridging the gap between complex cell biology and human civil rights.
+* **Harold Abelson (b. 1947) & Gerald Jay Sussman (b. 1947):** Both are esteemed professors of Electrical Engineering and Computer Science at MIT. They are founding directors of the Creative Commons and have shaped how computer science is taught globally.
+* **Brian Kernighan (b. 1942) & Dennis Ritchie (1941–2011):** Computer science pioneers who worked at Bell Labs. Ritchie created the C programming language and co-developed Unix; Kernighan co-authored the first book on C and contributed to many Unix tools.
+* **Rachel Carson (1907–1964):** An American marine biologist and conservationist. Her writing is credited with advancing the global environmental movement by shifting public opinion on the safety of chemical pesticides.
+* **Daniel Kahneman (1934–2024):** An Israeli-American psychologist and economist. He won the Nobel Prize in Economic Sciences for his work on the psychology of judgment and decision-making, despite never having taken an economics course.
+
+### 2. Fiction & Literature Authors
+* **George Orwell (1903–1950):** The pen name of Eric Blair, an English novelist and critic. His work is characterized by lucid prose and a biting opposition to totalitarianism, deeply influenced by his experiences in the Spanish Civil War.
+* **Harper Lee (1926–2016):** An American novelist known almost exclusively for *To Kill a Mockingbird*. She was awarded the Presidential Medal of Freedom for her contribution to literature and her exploration of racial ethics in the American South.
+* **F. Scott Fitzgerald (1896–1940):** An American novelist widely regarded as one of the greatest writers of the 20th century. He was the quintessential chronicler of the "Jazz Age," exploring themes of ambition and the disillusionment of the American Dream.
+* **Jane Austen (1775–1817):** An English novelist known primarily for her six major novels, which interpret, critique, and comment upon the British landed gentry at the end of the 18th century. Her plots often explore the dependence of women on marriage.
+* **Gabriel García Márquez (1927–2014):** A Colombian novelist and journalist. Considered one of the most significant authors of the 20th century, he was a pioneer of "Magical Realism" and won the Nobel Prize in Literature in 1982.
+* **Toni Morrison (1931–2019):** An American novelist whose works are celebrated for their epic themes, vivid dialogue, and richly detailed characters. She was the first African American woman to win the Nobel Prize in Literature.
+* **J.D. Salinger (1919–2010):** An American writer who led a very private life. Following the massive success of *The Catcher in the Rye*, he retreated from public life but remained a massive influence on the portrayal of adolescent angst.
+* **Aldous Huxley (1894–1963):** An English writer and philosopher. He was a member of the prominent Huxley family and spent his career exploring the intersection of science, mysticism, and social engineering.
+* **Mary Shelley (1797–1851):** An English novelist who wrote *Frankenstein* at age 19. She was the daughter of philosopher William Godwin and feminist Mary Wollstonecraft, and she was a key figure in the Romantic movement.
+* **Chinua Achebe (1930–2013):** A Nigerian novelist, poet, and critic. He is often called the "father of modern African literature" for his role in breaking the Western-centric narrative of the African continent.
+
+### 3. History & Geography Authors
+* **Yuval Noah Harari (b. 1976):** An Israeli public intellectual and professor of history at the Hebrew University of Jerusalem. He specializes in world history and the macro-historical processes that shape human society.
+* **Barbara Tuchman (1912–1989):** An American historian and author. She won the Pulitzer Prize twice and was known for her ability to write history with the narrative drive of a novel, making complex military events accessible.
+* **Peter Frankopan (b. 1971):** A British historian and professor at Oxford University. He is an expert on the history of the Mediterranean, the Middle East, and Central Asia, focusing on the historical importance of the Silk Roads.
+* **Jared Diamond (b. 1937):** An American geographer, historian, and ornithologist. His work focuses on how environmental and geographical factors—rather than cultural or genetic ones—shape the fate of human societies.
+* **Anne Frank (1929–1945):** A German-Dutch girl of Jewish heritage. Her diary, written while hiding from the Nazis, became a worldwide symbol of the human cost of the Holocaust after it was published by her father, the only surviving family member.
+* **Tom Standage (b. 1969):** A British journalist and author. He serves as the deputy editor of *The Economist* and is famous for his "edible" and "drinkable" histories that look at how food and technology change society.
+* **Dee Brown (1908–2002):** An American novelist and historian. He worked as a librarian for much of his life and used his research skills to document the often-neglected history of Native Americans during the expansion of the American West.
+* **Doris Kearns Goodwin (b. 1943):** An American biographer and historian. She is a former White House intern under Lyndon B. Johnson and has become one of the most respected chroniclers of U.S. presidential history.
+* **Tim Marshall (b. 1959):** A British journalist and author specializing in foreign affairs. He spent decades as a foreign correspondent, which informed his deep understanding of how geography dictates global conflict.
+* **Tony Judt (1948–2010):** A British-American historian who specialized in European history. He was a prominent public intellectual and founded the Remarque Institute at NYU, dedicated to the study of Europe.
+
+### 4. Social Science Authors
+* **Steven D. Levitt (b. 1967) & Stephen J. Dubner (b. 1963):** Levitt is a renowned economist at the University of Chicago, and Dubner is a journalist. Together, they popularized "data-driven" storytelling that applies economic principles to everyday social anomalies.
+* **Malcolm Gladwell (b. 1963):** A Canadian journalist and staff writer for *The New Yorker*. He is famous for his books that find hidden patterns in sociology and psychology, often challenging how we view "success" and "intuition."
+* **Susan Cain (b. 1968):** An American writer and lecturer. Formerly a corporate lawyer, she left the legal world to research introversion, eventually sparking a global conversation about the power of quiet temperaments.
+* **Michelle Alexander (b. 1967):** An American writer, civil rights advocate, and legal scholar. Her work focuses on the intersection of race and the law, specifically the systemic issues within the U.S. prison system.
+* **Matthew Desmond (b. 1979):** An American sociologist at Princeton University. He was awarded a MacArthur "Genius" Grant for his ethnographic work on poverty and housing, which involved living alongside his subjects to gather data.
+* **Steven Pinker (b. 1954):** A Canadian-American cognitive psychologist and linguist at Harvard. He is a prominent public intellectual who advocates for Enlightenment values and the use of data to track human progress.
+* **Hans Rosling (1948–2017):** A Swedish physician, academic, and statistician. He co-founded the Gapminder Foundation and became famous for his high-energy "TED" talks that used data to debunk myths about global development.
+* **Richard Thaler (b. 1945) & Cass Sunstein (b. 1954):** Thaler is a Nobel-winning economist known as the father of behavioral economics. Sunstein is a legal scholar and the most-cited law professor in the United States; together they influenced global public policy.
+* **Caroline Criado Pérez (b. 1984):** A British feminist activist and journalist. She is known for her successful campaigns to put women on banknotes and for her exhaustive research into the "gender data gap."
+
+### 5. Arts & Recreation Authors
+* **John Berger (1926–2017):** An English art critic, novelist, and painter. He was a Marxist intellectual who fundamentally changed how the public perceives the "ideology" and "male gaze" within classical art.
+* **E.H. Gombrich (1909–2001):** An Austrian-born art historian who spent most of his working life in the UK. He was a director of the Warburg Institute and is credited with making art history accessible to millions of non-experts.
+* **Susan Sontag (1933–2004):** An American writer, philosopher, and political activist. She was a dominant figure in 20th-century intellectual life, writing profoundly on photography, culture, and the "aesthetics of silence."
+* **Shea Serrano (b. 1981):** An American author and journalist. He began as a teacher before becoming a prominent writer for *The Ringer*, known for his unique, conversational, and often humorous approach to sports and movie analysis.
+* **Alain de Botton (b. 1969):** A Swiss-born British philosopher and author. He founded "The School of Life" and is known for his books that apply philosophical concepts to modern-day themes like travel, work, and architecture.
+* **Anthony Bourdain (1956–2018):** An American celebrity chef, author, and travel documentarian. He moved from the professional kitchen to the screen, using food as a medium to explore the "common humanity" of different cultures.
+* **Bob Dylan (b. 1941):** An American singer-songwriter and artist. Often called the "voice of a generation," his lyrical work earned him the Nobel Prize in Literature, making him one of the few musicians to be categorized as a literary figure.
+* **David Byrne (b. 1952):** A Scottish-American musician and founding member of the Talking Heads. He is a multi-disciplinary artist who explores the intersection of music, urban planning, and technology.
+* **Steven Pressfield (b. 1943):** An American author of historical fiction and non-fiction. He is best known in the creative community for his theories on "Resistance" and the discipline required to maintain a creative life.
+* **Walter Isaacson (b. 1952):** An American author and journalist. He has served as the CEO of the Aspen Institute and the editor of *Time*. He is arguably the world’s most famous biographer of scientific and creative geniuses.
+
+### 6. Philosophy & Religion Authors
+* **Marcus Aurelius (121–180 AD):** A Roman Emperor and the last of the "Five Good Emperors." He practiced Stoicism and wrote his *Meditations* as a personal exercise in self-improvement while on military campaigns.
+* **Plato (~427–347 BC):** An Athenian philosopher and the founder of the Academy. He was a student of Socrates and the teacher of Aristotle, helping to lay the very foundations of Western philosophy and science.
+* **Viktor Frankl (1905–1997):** An Austrian neurologist, psychiatrist, and Holocaust survivor. His experiences in the camps led him to develop Logotherapy, which focuses on the human drive to find meaning in life.
+* **Friedrich Nietzsche (1844–1900):** A German philosopher whose work has exerted a profound influence on modern intellectual history. He is known for his critiques of traditional religion and his radical questioning of objective truth.
+* **William James (1842–1910):** An American philosopher and psychologist. Often called the "Father of American psychology," he was a leader of the philosophical school of Pragmatism and a pioneer in the study of religious experience.
+* **The 14th Dalai Lama (b. 1935):** The spiritual leader of Tibet and a Nobel Peace Prize laureate. He has spent his life advocating for the welfare of Tibetans while teaching secular ethics and compassion to a global audience.
+* **Jostein Gaarder (b. 1952):** A Norwegian intellectual and author of several novels and short stories. He was a high school teacher before his novel *Sophie's World* became a global phenomenon in the 1990s.
+* **Robert M. Pirsig (1928–2017):** An American writer and philosopher. He worked as a technical writer before his philosophical novel *Zen and the Art of Motorcycle Maintenance* became a massive cultural touchstone for its exploration of "Quality."
+
+### 7. Practical Arts & Lifestyle Authors
+* **Irma S. Rombauer (1877–1962):** An American homemaker who self-published *The Joy of Cooking* after her husband's death. Her conversational style and clear instructions revolutionized home cooking in the United States.
+* **James Clear (b. 1986):** An American author and speaker. He began as a weightlifter and blogger, building a massive audience by researching the science of habits and decision-making.
+* **William Strunk Jr. (1869–1946) & E.B. White (1899–1985):** Strunk was a professor at Cornell; White was his student who later became a famous author (writing *Charlotte's Web*). White updated Strunk's classroom guide to create the world's most famous writing manual.
+* **Dale Carnegie (1888–1955):** An American writer and lecturer. He was a pioneer in the field of public speaking and self-improvement, teaching courses that helped people gain confidence in business and social settings.
+* **Marie Kondo (b. 1984):** A Japanese organizing consultant and author. She began tidying as a side job while in college and eventually created the "KonMari" method, becoming a global icon of organized living.
+* **David Allen (b. 1945):** An American productivity consultant. He spent years exploring different management styles before creating the "Getting Things Done" (GTD) methodology, which is now used by millions worldwide.
+* **Tim Ferriss (b. 1977):** An American entrepreneur and podcaster. He is known for "lifestyle design" and his "4-Hour" book series, which focuses on deconstructing complex skills into simple, manageable steps.
+* **Matthew Walker (b. 1973):** A British scientist and professor of neuroscience and psychology at UC Berkeley. He is one of the world's leading experts on the science of sleep and how it affects human performance.
+* **Napoleon Hill (1883–1970):** An American self-help author. He is widely considered the father of the modern success movement, having claimed to have been commissioned by Andrew Carnegie to study the habits of millionaires.
+* **Samin Nosrat (b. 1979):** An American chef, cookbook author, and TV host. She began her career at the legendary restaurant Chez Panisse and is celebrated for her ability to teach the fundamental principles of good food.

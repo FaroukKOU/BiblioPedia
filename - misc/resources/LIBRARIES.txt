@@ -1,0 +1,38 @@
+### 1. Bibliothèque nationale de France (BnF) - François-Mitterrand
+This is the national repository of France and one of the largest libraries in the world.
+* **Address:** Quai François Mauriac, 75706 Paris
+* **Opening Hours:** * Monday: 2:00 PM – 8:00 PM
+    * Tuesday to Saturday: 9:00 AM – 8:00 PM
+    * Sunday: 1:00 PM – 7:00 PM
+
+### 2. Bibliothèque publique d'information (BPI)
+Located inside the Centre Pompidou, this library is unique because it does not allow book loans—everything must be read on-site, and it is famous for its long queues.
+* **Address:** Place Georges-Pompidou, 75004 Paris
+* **Opening Hours:** * Monday, Wednesday, Thursday, Friday: 12:00 PM – 10:00 PM
+    * Saturday, Sunday: 11:00 AM – 10:00 PM
+    * Tuesday: Closed
+
+### 3. Bibliothèque Sainte-Geneviève
+This library is a favorite for students due to its stunning 19th-century iron-structure reading room and its location right next to the Panthéon.
+* **Address:** 10 Place du Panthéon, 75005 Paris
+* **Opening Hours:** * Monday to Saturday: 10:00 AM – 10:00 PM
+    * Sunday: Closed
+
+### 4. Bibliothèque Mazarine
+As the oldest public library in France (dating back to 1643), it offers a very classical, "old world" atmosphere for your Books Wikipedia.
+* **Address:** 23 Quai de Conti, 75006 Paris
+* **Opening Hours:** * Monday to Friday: 10:00 AM – 6:00 PM
+    * Saturday: 10:00 AM – 5:00 PM
+    * Sunday: Closed
+
+### 5. Bibliothèque de l'Hôtel de Ville
+A specialized library located inside the Paris City Hall, focusing on the history of Paris and social sciences.
+* **Address:** 5 Rue de Lobau, 75004 Paris
+* **Opening Hours:** * Monday to Friday: 9:30 AM – 6:00 PM
+    * Saturday & Sunday: Closed
+
+### 6. Bibliothèque Marguerite Durand
+This is a specialized public library focused on the history of women, feminism, and gender studies—perfect for linking to books like *Invisible Women*.
+* **Address:** 92 Avenue de France, 75013 Paris
+* **Opening Hours:** * Tuesday to Saturday: 2:00 PM – 6:00 PM
+    * Sunday & Monday: Closed

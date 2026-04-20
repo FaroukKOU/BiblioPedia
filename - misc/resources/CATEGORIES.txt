@@ -1,0 +1,8 @@
+Category,Scope & DESCRIPTION
+1. Fiction & Literature,"Novels, short stories, and poetry. Includes everything from contemporary fiction to classic literature."
+2. Science & Technology,"Medicine, engineering, biology, and computer science. This covers the technical and empirical fields."
+3. History & Geography,"Historical accounts, biographies of historical figures, and world travel/geography."
+4. Social Sciences,"Sociology, psychology, economics, and political science. Books about how human society functions."
+5. Arts & Recreation,"Architecture, music, cinema, sports, and photography. Focuses on human creativity and leisure."
+6. Philosophy & Religion,"Ethics, logic, religious texts, and the study of belief systems and thought."
+7. Practical Arts & Lifestyle,"Cookbooks, self-help, DIY, and craft books. Essential ""how-to"" knowledge for daily life."
